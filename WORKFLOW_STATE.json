@@ -7,8 +7,8 @@
   "aspect_ratio": "9:16",
   "current_phase": "video_generation",
   "current_status": "in_progress",
-  "last_verified_checkpoint": "batch_2_submitted_first_5_on_timeline",
-  "next_safe_action": "Wait for the second batch to complete, then append its five clips.",
+  "last_verified_checkpoint": "batch_4_submitted_first_15_on_timeline",
+  "next_safe_action": "Wait for scenes 16–20 to complete, then submit the final three.",
   "clonevoice": {
     "music_name": "El baile de los colores",
     "language": "Spanish",
@@ -23,9 +23,9 @@
     "scene_order_verified": true
   },
   "videoexpress": {
-    "submitted": 10,
-    "completed_verified": 5,
-    "timeline_scene_count": 5
+    "submitted": 20,
+    "completed_verified": 15,
+    "timeline_scene_count": 15
   },
   "previous_run_reference": "Original Jannat run preserved on main"
 }
