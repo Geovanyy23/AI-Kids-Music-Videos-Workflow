@@ -1,30 +1,19 @@
 {
   "run_id": "el-baile-de-los-colores-20261216",
-  "workflow_config_version": "2.10.0",
-  "authorization_mode": "single_GO_run_approval_after_intake",
   "project_title": "El baile de los colores",
   "export_name": "El baile de los colores",
   "language": "Spanish (Latin American)",
   "ratio": "Vertical",
   "aspect_ratio": "9:16",
-  "current_phase": "clonevoice_music",
+  "current_phase": "artistly_storyboard",
   "current_status": "in_progress",
-  "last_verified_checkpoint": "spanish_lyrics_saved_music_processing",
-  "next_safe_action": "Wait for the exact CloneVoice audio UUID to complete; do not regenerate.",
+  "last_verified_checkpoint": "clonevoice_completed",
+  "next_safe_action": "Transfer the completed Spanish song from the authenticated CloneVoice account to Artistly.",
   "clonevoice": {
     "music_name": "El baile de los colores",
-    "audio_id": "01a281d3-cd28-73dc-94b2-a3d69c3b95dd",
     "language": "Spanish",
-    "generation_status": "processing",
-    "version": "V3",
-    "lyrics_blocks": [
-      "Una niña y un niño salen a jugar.\nCon sus zapatitos empiezan a bailar.\nVen una manzana roja junto al sol,\ny dan una vuelta al ritmo del tambor.",
-      "Rojo, rojo, palmas al compás.\nAzul, azul, un pasito más.\nAmarillo, verde y naranja también,\n¡vamos a bailar, qué bonitos se ven!",
-      "Azul es el cielo, verde es el jardín.\nAmarilla la estrella que dibujo para ti.\nUna calabaza naranja vi rodar,\ny con mis dos manos te la voy a mostrar.",
-      "Rojo, rojo, palmas al compás.\nAzul, azul, un pasito más.\nAmarillo, verde y naranja también,\n¡vamos a bailar, qué bonitos se ven!",
-      "Juntamos las manos, hacemos un tren.\nPasito a la izquierda, a la derecha también.\nLos cinco colores nos vienen a saludar,\ny juntos damos vueltas sin dejar de bailar.",
-      "Rojo, rojo, palmas al compás.\nAzul, azul, un pasito más.\nAmarillo, verde y naranja también,\n¡vamos a bailar, qué bonitos se ven!"
-    ]
+    "generation_status": "completed",
+    "duration_seconds": 119.23
   },
   "artistly": {
     "status": "not_started"
@@ -32,8 +21,5 @@
   "videoexpress": {
     "status": "not_started"
   },
-  "external_side_effects": [
-    "CloneVoice music generation submitted once"
-  ],
   "previous_run_reference": "Original Jannat run preserved on main"
 }
