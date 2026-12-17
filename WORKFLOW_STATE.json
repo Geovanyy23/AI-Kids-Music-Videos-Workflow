@@ -5,10 +5,10 @@
   "language": "Spanish (Latin American)",
   "ratio": "Vertical",
   "aspect_ratio": "9:16",
-  "current_phase": "artistly_storyboard",
+  "current_phase": "videoexpress_import",
   "current_status": "in_progress",
-  "last_verified_checkpoint": "artistly_storyboard_submitted",
-  "next_safe_action": "Wait for the submitted storyboard to complete; do not submit again.",
+  "last_verified_checkpoint": "storyboard_23_private_scenes_verified",
+  "next_safe_action": "Prepare mouth-locked prompts and import the 23 verified designs into VideoExpress.",
   "clonevoice": {
     "music_name": "El baile de los colores",
     "language": "Spanish",
@@ -16,11 +16,11 @@
     "duration_seconds": 119.23
   },
   "artistly": {
-    "status": "processing",
+    "status": "completed",
     "agent": "Nursery Rhymes",
     "aspect_ratio": "9:16",
-    "audio_upload": "complete",
-    "generation_submitted": true
+    "scene_count": 23,
+    "scene_order_verified": true
   },
   "videoexpress": {
     "status": "not_started"
