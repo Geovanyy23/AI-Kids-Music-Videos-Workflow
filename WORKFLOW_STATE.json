@@ -5,10 +5,10 @@
   "language": "Spanish (Latin American)",
   "ratio": "Vertical",
   "aspect_ratio": "9:16",
-  "current_phase": "videoexpress_import",
+  "current_phase": "video_generation",
   "current_status": "in_progress",
-  "last_verified_checkpoint": "storyboard_23_private_scenes_verified",
-  "next_safe_action": "Prepare mouth-locked prompts and import the 23 verified designs into VideoExpress.",
+  "last_verified_checkpoint": "batch_2_submitted_first_5_on_timeline",
+  "next_safe_action": "Wait for the second batch to complete, then append its five clips.",
   "clonevoice": {
     "music_name": "El baile de los colores",
     "language": "Spanish",
@@ -23,7 +23,9 @@
     "scene_order_verified": true
   },
   "videoexpress": {
-    "status": "not_started"
+    "submitted": 10,
+    "completed_verified": 5,
+    "timeline_scene_count": 5
   },
   "previous_run_reference": "Original Jannat run preserved on main"
 }
