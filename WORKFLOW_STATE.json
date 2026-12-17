@@ -7,8 +7,8 @@
   "aspect_ratio": "9:16",
   "current_phase": "artistly_storyboard",
   "current_status": "in_progress",
-  "last_verified_checkpoint": "clonevoice_completed",
-  "next_safe_action": "Transfer the completed Spanish song from the authenticated CloneVoice account to Artistly.",
+  "last_verified_checkpoint": "artistly_storyboard_submitted",
+  "next_safe_action": "Wait for the submitted storyboard to complete; do not submit again.",
   "clonevoice": {
     "music_name": "El baile de los colores",
     "language": "Spanish",
@@ -16,7 +16,11 @@
     "duration_seconds": 119.23
   },
   "artistly": {
-    "status": "not_started"
+    "status": "processing",
+    "agent": "Nursery Rhymes",
+    "aspect_ratio": "9:16",
+    "audio_upload": "complete",
+    "generation_submitted": true
   },
   "videoexpress": {
     "status": "not_started"
