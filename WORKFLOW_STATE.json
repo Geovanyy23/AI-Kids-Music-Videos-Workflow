@@ -5,10 +5,10 @@
   "language": "Spanish (Latin American)",
   "ratio": "Vertical",
   "aspect_ratio": "9:16",
-  "current_phase": "video_generation",
-  "current_status": "in_progress",
-  "last_verified_checkpoint": "batch_4_submitted_first_15_on_timeline",
-  "next_safe_action": "Wait for scenes 16–20 to complete, then submit the final three.",
+  "current_phase": "rendering",
+  "current_status": "queued",
+  "last_verified_checkpoint": "project_saved_export_queue_confirmed",
+  "next_safe_action": "Check My Videos for the completed Full HD MP4. Do not submit a duplicate render.",
   "clonevoice": {
     "music_name": "El baile de los colores",
     "language": "Spanish",
@@ -23,9 +23,20 @@
     "scene_order_verified": true
   },
   "videoexpress": {
-    "submitted": 20,
-    "completed_verified": 15,
-    "timeline_scene_count": 15
+    "submitted": 23,
+    "completed_verified": 23,
+    "timeline_scene_count": 23,
+    "audio_added": true,
+    "endpoint_aligned_in_editor": true,
+    "project_saved": true,
+    "export": {
+      "format": "mp4",
+      "resolution": "FullHD",
+      "quality": "High",
+      "aspect_ratio": "9:16",
+      "queue_submission_verified": true,
+      "output_verified": false
+    }
   },
   "previous_run_reference": "Original Jannat run preserved on main"
 }
