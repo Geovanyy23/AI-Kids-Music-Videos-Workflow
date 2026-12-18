@@ -3,10 +3,10 @@
   "project_title": "El desfile de los animales",
   "language": "Spanish (Latin American)",
   "aspect_ratio": "9:16",
-  "current_phase": "video_generation",
-  "current_status": "in_progress",
-  "last_verified_checkpoint": "final_two_submitted_first_fifteen_completed",
-  "next_safe_action": "Verify last two clips, then assemble and synchronize the timeline.",
+  "current_phase": "rendering",
+  "current_status": "queued",
+  "last_verified_checkpoint": "project_saved_export_queue_confirmed",
+  "next_safe_action": "Check My Videos for the rendered MP4; do not submit a duplicate export.",
   "clonevoice": {
     "generation_status": "completed",
     "duration_seconds": 82.82
@@ -20,7 +20,20 @@
   "videoexpress": {
     "imported_images": 17,
     "submitted": 17,
-    "completed_verified": 15,
-    "timeline_scene_count": 0
+    "completed_verified": 17,
+    "timeline_scene_count": 17,
+    "story_order_verified": true,
+    "audio_added": true,
+    "endpoint_aligned_in_editor": true,
+    "project_saved": true,
+    "export": {
+      "format": "mp4",
+      "resolution": "FullHD",
+      "quality": "High",
+      "aspect_ratio": "9:16",
+      "queue_submission_verified": true,
+      "queue_position": 1,
+      "output_verified": false
+    }
   }
 }
