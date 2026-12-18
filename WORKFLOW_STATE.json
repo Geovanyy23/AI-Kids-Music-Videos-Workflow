@@ -5,10 +5,10 @@
   "language": "Spanish (Latin American)",
   "ratio": "Vertical",
   "aspect_ratio": "9:16",
-  "current_phase": "rendering",
-  "current_status": "queued",
-  "last_verified_checkpoint": "project_saved_export_queue_confirmed",
-  "next_safe_action": "Check My Videos for the completed Full HD MP4. Do not submit a duplicate render.",
+  "current_phase": "complete",
+  "current_status": "completed",
+  "last_verified_checkpoint": "rendered_mp4_visible_in_my_videos",
+  "next_safe_action": "Download the completed MP4 from My Videos if desired.",
   "clonevoice": {
     "music_name": "El baile de los colores",
     "language": "Spanish",
@@ -35,7 +35,8 @@
       "quality": "High",
       "aspect_ratio": "9:16",
       "queue_submission_verified": true,
-      "output_verified": false
+      "output_verified": true,
+      "output_size_mb": 59.49
     }
   },
   "previous_run_reference": "Original Jannat run preserved on main"
