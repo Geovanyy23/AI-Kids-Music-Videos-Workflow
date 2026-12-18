@@ -5,8 +5,8 @@
   "aspect_ratio": "9:16",
   "current_phase": "video_generation",
   "current_status": "in_progress",
-  "last_verified_checkpoint": "second_five_submitted_first_five_completed",
-  "next_safe_action": "Verify second batch completion, then submit scenes 11–15.",
+  "last_verified_checkpoint": "final_two_submitted_first_fifteen_completed",
+  "next_safe_action": "Verify last two clips, then assemble and synchronize the timeline.",
   "clonevoice": {
     "generation_status": "completed",
     "duration_seconds": 82.82
@@ -19,8 +19,8 @@
   },
   "videoexpress": {
     "imported_images": 17,
-    "submitted": 10,
-    "completed_verified": 5,
+    "submitted": 17,
+    "completed_verified": 15,
     "timeline_scene_count": 0
   }
 }
