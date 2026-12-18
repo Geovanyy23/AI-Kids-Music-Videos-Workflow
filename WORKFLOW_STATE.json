@@ -3,10 +3,10 @@
   "project_title": "El desfile de los animales",
   "language": "Spanish (Latin American)",
   "aspect_ratio": "9:16",
-  "current_phase": "rendering",
-  "current_status": "queued",
-  "last_verified_checkpoint": "project_saved_export_queue_confirmed",
-  "next_safe_action": "Check My Videos for the rendered MP4; do not submit a duplicate export.",
+  "current_phase": "complete",
+  "current_status": "completed",
+  "last_verified_checkpoint": "rendered_mp4_visible_in_my_videos",
+  "next_safe_action": "Download the completed MP4 from My Videos if desired.",
   "clonevoice": {
     "generation_status": "completed",
     "duration_seconds": 82.82
@@ -33,7 +33,8 @@
       "aspect_ratio": "9:16",
       "queue_submission_verified": true,
       "queue_position": 1,
-      "output_verified": false
+      "output_verified": true,
+      "output_size_mb": 43.16
     }
   }
 }
